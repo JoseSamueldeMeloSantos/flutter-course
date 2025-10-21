@@ -1,0 +1,5 @@
+composicao: quando um atributo de associacao e obrigatorio para a existencia 
+
+agregacao: quando um atributo de associao nao e obrigado
+
+associacao: o é uma relação genérica entre objetos, onde um pode usar ou se comunicar com o outro
